@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Morgan — Software Engineer</title>
+<meta name="description" content="Portfolio of Alex Morgan, software engineer. Projects, skills, and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="topbar">
+  <a href="#top" class="brand">AM<span class="brand-dot">.</span></a>
+  <nav class="filetabs">
+    <a href="#about">/about</a>
+    <a href="#work">/work</a>
+    <a href="#skills">/skills</a>
+    <a href="#contact">/contact</a>
+  </nav>
+  <a href="resume.pdf" class="resume-btn" download>Résumé ↓</a>
+  <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <p class="hero-eyebrow">// personal portfolio</p>
+      <h1 class="hero-line" aria-label="Alex Morgan builds software that ships.">
+        <span class="type-target"></span><span class="cursor" aria-hidden="true"></span>
+      </h1>
+      <p class="hero-sub">Software engineer focused on backend systems, developer tooling, and the occasional too-ambitious side project. Based in Karachi, working with teams everywhere.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">View work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-meta" aria-hidden="true">
+      <span>node --version</span>
+      <span>v22.4.0</span>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="tag">/about</span>
+      <h2>A bit about me</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a software engineer who likes the unglamorous parts of the job: clean migrations, fast CI, error messages that actually help the next person debugging at 2am. I spend most of my time in backend systems and developer tooling, with enough frontend experience to be dangerous in a good way.</p>
+        <p>Outside of work I'm usually pulling apart some new framework just to see how it's built, or rewriting a tool I already have working fine because I think I can make it 200ms faster. I care about software that respects the people using it — and the people maintaining it six months later.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-row"><span>Location</span><span>Karachi, PK</span></div>
+        <div class="about-card-row"><span>Focus</span><span>Backend &amp; tooling</span></div>
+        <div class="about-card-row"><span>Currently</span><span>Open to work</span></div>
+        <div class="about-card-row"><span>Reply time</span><span>&lt; 24 hrs</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="section-head">
+      <span class="tag">/work</span>
+      <h2>Selected projects</h2>
+    </div>
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-card-top">
+          <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-green"></span>
+          <span class="project-filename">routine.config.ts</span>
+        </div>
+        <div class="project-card-body">
+          <h3>Routine</h3>
+          <p>A habit-tracking API with a CLI client. Built to explore event-sourced data models — every check-in is an immutable event, streaks are derived, not stored.</p>
+          <ul class="stack-list">
+            <li>Node.js</li><li>PostgreSQL</li><li>Redis</li>
+          </ul>
+        </div>
+        <div class="project-card-foot">
+          <a href="#">Live demo →</a>
+          <a href="#">Source →</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-top">
+          <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-green"></span>
+          <span class="project-filename">linthouse.py</span>
+        </div>
+        <div class="project-card-body">
+          <h3>Linthouse</h3>
+          <p>A configurable linting layer for internal style guides. Teams write rules in plain YAML; Linthouse compiles them into AST checks. Used by three teams internally.</p>
+          <ul class="stack-list">
+            <li>Python</li><li>AST</li><li>YAML</li>
+          </ul>
+        </div>
+        <div class="project-card-foot">
+          <a href="#">Live demo →</a>
+          <a href="#">Source →</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-top">
+          <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-green"></span>
+          <span class="project-filename">ferry/main.go</span>
+        </div>
+        <div class="project-card-body">
+          <h3>Ferry</h3>
+          <p>A small, boring, reliable job queue for Go services. No dashboard, no UI — just a library that does retries and backoff correctly so you stop reinventing it.</p>
+          <ul class="stack-list">
+            <li>Go</li><li>SQLite</li><li>Cron</li>
+          </ul>
+        </div>
+        <div class="project-card-foot">
+          <a href="#">Live demo →</a>
+          <a href="#">Source →</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-top">
+          <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-green"></span>
+          <span class="project-filename">tideline.json</span>
+        </div>
+        <div class="project-card-body">
+          <h3>Tideline</h3>
+          <p>A timeline visualization widget for tracking long-running migrations across services, with drift detection between expected and actual completion.</p>
+          <ul class="stack-list">
+            <li>TypeScript</li><li>D3.js</li><li>WebSockets</li>
+          </ul>
+        </div>
+        <div class="project-card-foot">
+          <a href="#">Live demo →</a>
+          <a href="#">Source →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="section-head">
+      <span class="tag">/skills</span>
+      <h2>Tools &amp; technologies</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h4>Languages</h4>
+        <div class="chip-row">
+          <span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">Go</span><span class="chip">SQL</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Backend</h4>
+        <div class="chip-row">
+          <span class="chip">Node.js</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">REST &amp; gRPC</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Frontend</h4>
+        <div class="chip-row">
+          <span class="chip">React</span><span class="chip">D3.js</span><span class="chip">Tailwind</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Infra &amp; tools</h4>
+        <div class="chip-row">
+          <span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">Vercel</span><span class="chip">Linux</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-contact" id="contact">
+    <div class="section-head">
+      <span class="tag">/contact</span>
+      <h2>Let's talk</h2>
+    </div>
+    <div class="contact-grid">
+      <form class="contact-form" id="contact-form">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" required placeholder="Your name">
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required placeholder="you@example.com">
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" required placeholder="What's on your mind?" rows="5"></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p class="form-note" id="form-note"></p>
+      </form>
+      <div class="contact-links">
+        <a href="mailto:hello@alexmorgan.dev" class="contact-link">
+          <span>Email</span>
+          <strong>hello@alexmorgan.dev</strong>
+        </a>
+        <a href="https://github.com" class="contact-link" target="_blank" rel="noopener">
+          <span>GitHub</span>
+          <strong>github.com/alexmorgan</strong>
+        </a>
+        <a href="https://linkedin.com" class="contact-link" target="_blank" rel="noopener">
+          <span>LinkedIn</span>
+          <strong>linkedin.com/in/alexmorgan</strong>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Built by Alex Morgan. Deployed on Vercel.</p>
+  <p class="footer-year">© <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
