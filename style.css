@@ -263,6 +263,52 @@ img { max-width: 100%; display: block; }
 .about-card-row span:first-child { color: var(--slate-dark); }
 .about-card-row span:last-child { color: var(--amber-soft); }
 
+/* ===== Experience ===== */
+.exp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.exp-item {
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+}
+.exp-item:first-child { border-top: none; padding-top: 0; }
+
+.exp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+.exp-head h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.35rem;
+  margin: 0;
+}
+.exp-date {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--amber-soft);
+  white-space: nowrap;
+}
+.exp-company {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--slate-dark);
+  margin: 0 0 14px;
+}
+.exp-desc {
+  color: var(--slate);
+  font-size: 0.98rem;
+  margin: 0;
+  max-width: 760px;
+}
+
 /* ===== Work / Projects ===== */
 .project-grid {
   display: grid;
@@ -344,10 +390,11 @@ img { max-width: 100%; display: block; }
 /* ===== Skills ===== */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 36px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px 28px;
 }
-@media (max-width: 760px) { .skills-grid { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .skills-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .skills-grid { grid-template-columns: 1fr; } }
 
 .skill-group h4 {
   font-family: var(--font-mono);

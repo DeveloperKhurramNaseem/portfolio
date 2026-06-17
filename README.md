@@ -1,33 +1,28 @@
-# Personal Portfolio
+# M Khuram Naseem — Portfolio
 
-A static portfolio site — plain HTML, CSS, and JS, no build step required.
+Static portfolio site (HTML/CSS/JS, no build step) built from your resume and project list.
 
 ## Files
 - `index.html` — page structure and content
-- `style.css` — all styling (colors, type, layout)
-- `script.js` — hero typing effect, mobile nav toggle, contact form handling
-- `resume.pdf` — **add your own resume here** with this exact filename so the "Résumé ↓" button works (or remove that button from `index.html` if you don't want it)
+- `style.css` — all styling
+- `script.js` — hero typing effect, mobile nav, contact form handling
+- `resume.pdf` — your actual resume, already wired to the "Résumé ↓" button
 
-## Before you deploy: personalize it
-Open `index.html` and replace the placeholder content:
-- Your name (currently "Alex Morgan") — appears in `<title>`, the hero heading text in `script.js`, the footer, and contact email/handles
-- The hero typing line — edit the `full` variable near the top of `script.js`
-- About section text
-- Project cards — swap in your real projects, links, and tech stacks
-- Skills/chips — adjust to your actual stack
-- Contact links — update the email, GitHub, and LinkedIn URLs
-- Add a real `resume.pdf` file in this folder
+## Content included
+- About section using your own description
+- Experience: Logiqon (Senior Flutter Developer) and CAS (Android Dev Intern → Flutter Developer)
+- 7 shipped apps with real Play Store / App Store links: AddMee/HelpMee, Shopeedo Eats, Shopeedo Seller, Shopeedo Rider, Caterbid, GuapLink, CAS Elms
+- Skills grouped exactly as on your resume: mobile & app dev, state management, backend & integrations, payments & security, tooling, education
+- Contact section with your real email, phone, and LinkedIn
 
-The contact form currently just shows a placeholder message on submit — it's not wired to send anywhere yet. To make it functional, either:
-- Use a form service like Formspree or Web3Forms (just point the form's `action` at their endpoint), or
-- Add a Vercel serverless function under `/api` if you want full control
+## Things worth double-checking before you publish
+- GuapLink and Shopeedo Rider only had Play Store links in what you sent — add App Store links in `index.html` if those exist too
+- Caterbid's project description in the original list didn't restate the marketplace details you gave Logiqon-side, so I pulled that copy from your resume — skim it to make sure it still matches the current app
+- The contact form is currently a placeholder (no backend). Wire it to a service like Formspree or a Vercel serverless function if you want to actually receive messages through it
 
 ## Local preview
-Just open `index.html` in a browser, or run a simple local server:
+Open `index.html` directly in a browser, or run:
 ```
 python3 -m http.server 8080
 ```
-then visit `http://localhost:8080`.
-
-## Deploying
-See the deployment walkthrough provided alongside this project for the full GitHub → Vercel → custom domain steps.
+and visit `http://localhost:8080`.

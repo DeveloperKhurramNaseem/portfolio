@@ -6,7 +6,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
   const target = document.querySelector('.type-target');
   if (!target) return;
 
-  const full = 'Alex Morgan builds software that ships.';
+  const full = 'M Khuram Naseem ships mobile apps that work.';
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   if (reduceMotion) {
@@ -54,7 +54,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
     e.preventDefault();
     // This is a static site with no backend wired up yet.
     // Replace this with a real submission handler (Formspree, an API route, etc.)
-    note.textContent = 'Thanks! This form is a placeholder — wire it up to an endpoint to receive messages.';
+    note.textContent = "Thanks! This form is a placeholder — wire it up to an endpoint to receive messages.";
     form.reset();
   });
 })();
